@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&family=Oswald:wght@500;700&display=swap');
+
+:root{
+  --laranja:#ff6a00;
+  --bordo:#c6402b;
+  --antracito:#111418;
+  --cinza:#1f2328;
+  --branco:#f6f7f9;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:'Montserrat',sans-serif;
+  background:
+    radial-gradient(900px 500px at 80% -10%, rgba(255,106,0,.15), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(198,64,43,.15), transparent 60%),
+    var(--antracito);
+  color:var(--branco);
+}
+
+/* Cabeçalho */
+.cabecalho{
+  background:linear-gradient(90deg, var(--cinza), transparent);
+  border-bottom:2px solid rgba(255,255,255,.1);
+}
+.nav .nav-link{color:var(--branco);font-weight:700}
+.nav .nav-link:hover{opacity:.85}
+
+/* Hero */
+.hero{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:2rem;
+  align-items:center;
+  padding:3rem 2rem;
+  border-radius:20px;
+
+  /* 🏀 fundo */
+  background:linear-gradient(180deg, rgba(17,20,24,.7), rgba(0,0,0,.8)), 
+             url('img/fundo.jpg') center/cover no-repeat;
+}
+
+.titulo{
+  font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:1px;
+  font-size:clamp(2rem,6vw,4rem); color:var(--laranja);
+}
+.btn-cta{
+  background:var(--laranja); color:#1a1a1a; border:none; border-radius:999px;
+  padding:.9rem 1.4rem; font-weight:800;
+}
+.btn-cta:hover{filter:brightness(.95)}
+
+.bloco{margin:4rem 0}
+.lista-destaques{margin:0;padding-left:1.2rem}
+#galeria{background:rgba(255,255,255,.04);padding:2rem;border-radius:16px}
+
+/* Formulário */
+.maxw{max-width:760px}
+.card-form{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:16px;backdrop-filter:blur(4px);
+}
+.form-control{background:#1b1f24;border:none;color:#fff}
+.form-control:focus{box-shadow:0 0 0 2px var(--laranja)}
+.form-label{background-color: #ff6a00;}
+
+/* Rodapé */
+.rodape{border-top:1px solid rgba(255,255,255,.15);text-align:center}
+
+/* Acessibilidade */
+#acessibilidade{position:fixed;right:20px;bottom:20px;z-index:1000}
+#botao-acessibilidade{
+  background:var(--laranja);color:#1a1a1a;border:none;border-radius:50%;
+  width:48px;height:48px;font-size:20px;cursor:pointer;
+  box-shadow:0 8px 24px rgba(0,0,0,.4);transition:transform .3s ease
+}
+#botao-acessibilidade.rotacao-botao{transform:rotate(180deg)}
+.lista-acessibilidade{
+  display:none;list-style:none;margin-top:6px;padding:8px 10px;border-radius:10px;
+  background:rgba(0,0,0,.85);border:1px solid rgba(255,255,255,.15)
+}
+.lista-acessibilidade li{margin:6px 0}
+.lista-acessibilidade button{
+  width:100%;padding:6px 10px;border-radius:8px;background:#0f1216;color:#fff;
+  border:1px solid var(--laranja);cursor:pointer;font-weight:800
+}
+.apresenta-lista{display:block}
+.alto-contraste{background:#000 !important;color:#ff0 !important}
